@@ -1,10 +1,16 @@
-# 基于视频大模型的通用视频高光剪辑
+<img src="docs/visual/banner.svg" width="100%" alt="基于视频大模型的通用视频高光剪辑" />
 
-[English](README.md) · [剪辑示例](docs/example.md) · [祝宇畅](https://github.com/ihffu3)
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="docs/example.md">剪辑示例</a> &nbsp;·&nbsp; <a href="#验证结果">验证结果</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">祝宇畅</a></p>
 
-**2026 全球校园人工智能算法精英大赛 · 产业命题赛道 · 国赛一等奖，全国第 2 名**
+<h1 align="center">基于视频大模型的通用视频高光剪辑</h1>
+
+<p align="center">🏆 <strong>2026 全球校园人工智能算法精英大赛 · 产业命题赛道 · 国赛一等奖，全国第 2 名</strong></p>
 
 高光剪辑要同时决定两件事。时间上，精彩动作从哪一帧开始、到哪一帧结束？空间上，横屏转竖屏后，主体能否一直留在画面里？项目在 90 亿参数上限内，把时间区间选择和不同画幅的裁剪放入同一套推理流程。
+
+<img src="docs/visual/cut-cn.svg" width="100%" alt="虚构的逐秒剪辑示例。初剪保留 8 秒，删除两段铺垫后保留 6 秒关键动作。" />
+
+这个[虚构的 12 秒示例](docs/example.md)展示了如何去掉两段铺垫并保留 6 秒动作。比赛实测数据见下方验证结果。
 
 ## 从候选片段到剪辑结果
 

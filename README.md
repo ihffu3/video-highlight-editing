@@ -1,12 +1,16 @@
-# Video highlight editing with a multimodal model
+<img src="docs/visual/banner.svg" width="100%" alt="Multimodal video highlight editing" />
 
-[中文](README_CN.md) · [Editing example](docs/example.md) · [Yuchang Zhu](https://github.com/ihffu3)
+<p align="center"><a href="README_CN.md">中文</a> &nbsp;·&nbsp; <a href="docs/example.md">Framing example</a> &nbsp;·&nbsp; <a href="#recorded-checks">Results</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">Yuchang Zhu</a></p>
 
-**National First Prize · 2nd place overall in the track**
+<h1 align="center">Multimodal video highlight editing</h1>
 
-2026 全球校园人工智能算法精英大赛 · 产业命题赛道
+<p align="center">🏆 <strong>National First Prize · 2nd place overall in the track</strong> <br>2026 全球校园人工智能算法精英大赛 · 产业命题赛道</p>
 
 A highlight editor makes two linked decisions. It must pick the part of the action worth keeping and keep the subject in frame when the output aspect ratio changes. The competition system combined temporal selection and spatial cropping under a 9B-parameter deployment limit.
+
+<img src="docs/visual/cut.svg" width="100%" alt="Illustration. An eight-second first edit becomes six seconds when two seconds of lead-in are removed." />
+
+In this [illustrative 12-second clip](docs/example.md), two lead-ins are removed and all six seconds of action remain. The competition metrics appear below.
 
 ## How the editor works
 
